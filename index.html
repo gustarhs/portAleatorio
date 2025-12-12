@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <section class="hero-section">
+        <div class="hero-left">
+            <nav class="nav">
+                <ul class="list-ul">
+                    <li>home</li>
+                    <li>sobre mim</li>
+                    <li>habilidades</li>
+                    <li>projetos</li>
+                    <li>contato</li>
+                </ul>
+            </nav>
+        </div>
+        <div class="hero-right">
+            <div class="left">
+                <div class="texts">
+                    <h1>portfólio</h1>
+                    <p>desenvolvedor full-stack</p>
+                </div>
+                <div class="buttons-hero">
+                    <a href="">Conhecer o meu trabalho</a>
+                    <a href="">Ver meus projetos</a>
+                </div>
+            </div>
+            <div class="right">
+                <div class="language">
+                    <div class="lang">
+                        <button onclick="trocarTema()">
+                            <i class="fa-solid fa-moon"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="photo">
+                    <img src="imgs/photo-me.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="about-me">
+        <div class="content">
+            <div class="texts-about">
+                <h1>sobre mim</h1>
+                <p>Em 2016 coloquei como uma das metas do ano "Aprender a fazer um bom nhoque", mas foi só no final
+                    de 2018 que finalmente fiz um nhoque com cara e sabor de nhoque. Um prato que eu pensei "Eu pagaria
+                    por isso em um restaurante. Não pagaria muito caro, mas pagaria". E considerando meus talentos
+                    gastronômicos, pra mim isso foi uma baita conquista, que só foi possível porque eu me empenhei muito
+                    mais do que nos anos anteriores. Em um mês eu fiz mais nhoques (e tentativas de nhoques) do que a
+                    soma de todas as tentativas dos dois anos anteriores. Eu aprendi empiricamente que a repetição
+                    constante é um importante hábito para aprendermos a fazer algo que exige técnica, tal como
+                    escrever... Que é uma das minhas metas de 2019 :)</p>
+            </div>
+            <div class="card">
+                <div class="content-card">
+
+                    <h1>CURIOSIDADES</h1>
+
+                    <div class="desc-container">
+
+                        <div class="desc">
+                            <div class="photo-me">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <p>Boa resolução de problemas</p>
+                        </div>
+
+                        <div class="desc">
+                            <div class="photo-me">
+                                <i class="fa-solid fa-face-smile"></i>
+                            </div>
+                            <p>Flexível</p>
+                        </div>
+
+                        <div class="desc">
+                            <div class="photo-me">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <p>Criatividade</p>
+                        </div>
+
+                        <div class="desc">
+                            <div class="photo-me">
+                                <i class="fa-solid fa-comment"></i>
+                            </div>
+                            <p>Comunicação</p>
+                        </div>
+
+                        <div class="desc">
+                            <div class="photo-me">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <p>Gestão de tempo</p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="skills">
+        <h1>habilidades</h1>
+        <div class="skills-all">
+            <div class="skill-card">
+                <i class="fa-brands fa-html5"></i>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-css3-alt"></i>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-js"></i>
+            </div>
+        </div>  
+    </section>
+
+
+    <section class="project">
+        <h1 class="projecth1">projetos</h1>
+        <div class="cards-all">
+            <div class="card-project">
+                <h1>Reprodução de site</h1>
+                <p>Aplicação simples e funcional desen-
+                    volvida em Javascript para gerenciar
+                    tarefas do dia a dia . Permite adicionar ,
+                    remover e visualizar itens</p>
+                <div class="infos">
+                    <a href="">html</a>
+                    <a href="">css</a>
+                </div>
+            </div>
+                        <div class="card-project">
+                <h1>Reprodução de site</h1>
+                <p>Aplicação simples e funcional desen-
+                    volvida em Javascript para gerenciar
+                    tarefas do dia a dia . Permite adicionar ,
+                    remover e visualizar itens</p>
+                <div class="infos">
+                    <a href="">html</a>
+                    <a href="">css</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h1>contato</h1>
+        <form action="" method="post">
+            <div class="contact-inputs">
+                <input type="text" placeholder="Digite o seu nome" id="name">
+                <input type="text" placeholder="Digite a sua mensagem" id="email">
+            </div>
+            <textarea name="" id="message" placeholder="Digite o assunto da sua mensagem:"></textarea>
+            <button>Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <footer>Feito por gustavo soares , afim de testar seus conhecimentos</footer>
+</body>
+
+</html>
